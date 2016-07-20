@@ -1,0 +1,10 @@
+The bone marrow transplant is a medical procedure undertaken to replace damaged or destroyed bone marrow with healthy bone marrow stem cells. The Bone Marrow is the soft fatty, semi solid tissue that resides inside the bones. Diseases affecting the bone marrow such as aplastic anemia, thalassemia, immune deficiencies and blood cancers (leukemia) can be cured in some patients with an allogeneic hematopoietic stem cells transplant.
+
+These are highly specialized procedures that require high degree of clinical expertise and state of the art facilities for successful implementation. Given the fact that there are various complications that could arise due to the underlying cause of the diseases, age, general conditions of the patient and the chemotherapy or radiotherapy given before the transplant – only a few hospitals undertake the procedure and fewer are able to do so successfully for a great length of time.
+
+[Global Hospitals](http://www.globalhospitalsindia.com/) employs a team that comprises of dedicated medical oncologists, hemato oncologists, infectious disease specialists, blood bank physicians, hemato pathologists, microbiologist specialized nursing and technical staff to give the patients some of the most advanced and critical care in bone marrow transplants.
+
+The hospital is considered one of the best bone marrow transplant hospitals in India because of the first of its kind dedicated Lab that is equipped with the most advanced infrastructure and blood bank. The lab is supported by state of the art facilities available with the microbiology and pathology departments to give patients a holistic treatment options.
+
+The hospital undertakes all the different types of bone marrow transplant such as – autologous bone marrow transplant, allogenic bone marrow transplants as well as umbilical cord transplant. The doctors make a comprehensive assessment of the patient’s disease, the underlying factors and other factors before prescribing a specific type of transplant.  
+
